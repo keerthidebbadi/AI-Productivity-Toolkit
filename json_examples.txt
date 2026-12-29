@@ -1,0 +1,23 @@
+# JSON Output Example
+
+## Prompt
+Create student information in JSON format.
+
+Student name: Rahul
+Age: 20
+Course: Computer Science
+
+Return these fields:
+- name
+- age
+- course
+
+## Expected Output
+{
+  "name": "Rahul",
+  "age": 20,
+  "course": "Computer Science"
+}
+
+## Learning
+JSON helps AI return information in a structured format.

@@ -1,0 +1,18 @@
+# Content Generation Example
+
+## Prompt
+Act as a professional email writer.
+
+Write an email requesting an extension for submitting an assignment.
+
+Requirements:
+- Professional tone
+- Simple English
+- Maximum 100 words
+- Include a subject line
+
+## Expected Output
+A professional email with a subject line and a polite request for an assignment extension.
+
+## Learning
+Content generation uses AI to create new content based on instructions.

@@ -1,0 +1,15 @@
+# Summarization Example
+
+## Prompt
+Summarize the following text in three bullet points.
+
+Text:
+Artificial Intelligence is changing the world. It helps businesses automate tasks, improves healthcare, supports education and makes information easier to access.
+
+## Expected Output
+- AI is transforming many industries.
+- It helps automate tasks and improve services.
+- It supports education and access to information.
+
+## Learning
+Summarization converts long information into shorter and meaningful content.

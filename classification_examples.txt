@@ -1,0 +1,19 @@
+# Classification Example
+
+## Prompt
+Classify these customer reviews as Positive, Negative or Neutral.
+
+1. The product is excellent.
+2. The delivery was very late.
+3. The product is okay.
+
+## Expected Output
+
+| Review | Classification |
+|---|---|
+| The product is excellent. | Positive |
+| The delivery was very late. | Negative |
+| The product is okay. | Neutral |
+
+## Learning
+Classification organizes information into predefined categories.
